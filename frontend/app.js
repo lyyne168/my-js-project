@@ -1,4 +1,4 @@
-const API = 'http://localhost:3000/api/tasks';
+const API = '/api/tasks';
 
 const todoInput = document.getElementById('todoInput');
 const addBtn = document.getElementById('addBtn');
